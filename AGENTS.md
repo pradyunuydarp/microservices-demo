@@ -41,7 +41,7 @@ maps each slide to the repo.
   failure demo. Setup/Execute/Verify/Teardown phases are labelled.
 - `.github/workflows/ci.yml`: `test` (`./mvnw -B verify`), `smoke` (Compose), `publish`
   (push to `main` only: images to `ghcr.io/<owner>/<repo>/<service>:<sha>` and `:latest`).
-- `docs/`: `SLIDES.md`, `DEFINING.md`, `SECURING.md`, `TESTING.md`, `DEPLOYING.md`, `LAB.md`.
+- `docs/`: `SLIDES.md`, `DEFINING.md`, `SECURING.md`, `TESTING.md`, `DEPLOYING.md`, `LAB.md`, `VIDEO.md` (scripts for the two demo videos).
   LAB's code blocks were tested; keep them in sync with the code.
 
 ## Commands

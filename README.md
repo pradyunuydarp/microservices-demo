@@ -9,7 +9,7 @@ The repo follows the four parts of the Microservices lecture: **defining**, **se
 **testing** and **deploying** microservices. Each part has a short section below and a
 longer page in `docs/`. [docs/SLIDES.md](docs/SLIDES.md) walks the deck slide by slide and
 says what to open or run for each slide. For a hands-on class session, follow
-[docs/LAB.md](docs/LAB.md).
+[docs/LAB.md](docs/LAB.md). To record the two demo videos, use [docs/VIDEO.md](docs/VIDEO.md).
 
 Use it to learn:
 
@@ -414,7 +414,7 @@ On purpose, to stay small:
 ├── scripts/smoke.sh        end-to-end test, including security and the failure demo
 ├── Makefile                optional shortcuts
 ├── .github/workflows/      CI: tests, smoke test, images to ghcr.io
-├── docs/                   SLIDES.md (lecture map), DEFINING, SECURING, TESTING, DEPLOYING, LAB
+├── docs/                   SLIDES.md (lecture map), DEFINING, SECURING, TESTING, DEPLOYING, LAB, VIDEO
 ├── api-gateway/            Spring Cloud Gateway; routes in application.yml, token checks in SecurityConfig
 ├── auth-service/           OAuth 2.0 authorization server; clients in application.yml
 ├── menu-service/
